@@ -23,7 +23,7 @@ export class AppComponent {
       password: this.password
     };
 
-    this.http.post('https://localhost:44330/api/Login', data)
+    this.http.post('https://backend-code-maintain.onrender.com/api/login', data)
       .subscribe({
         next: (res) => {
           console.log(res);
